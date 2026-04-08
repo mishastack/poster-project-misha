@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Студия Дизайна | Портфолио</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- 
+      ===============================================================
+      ИНСТРУКЦИЯ КАК РАЗДЕЛИТЬ НА 2 ФАЙЛА (HTML и CSS):
+      1. Создайте в папке с сайтом файл с названием: style.css
+      2. Вырежьте абсолютно весь текст между тегами <style> и </style> 
+         (включая сами стили) и вставьте в style.css
+      3. Удалите теги <style> и </style> из этого файла.
+      4. Вместо них напишите одну строчку:
+         <link rel="stylesheet" href="style.css">
+      Всё! Ваш сайт будет работать через отдельный CSS файл.
+      ===============================================================
+    -->
+</head>
+<body>
+
+    <!-- ШАПКА -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Design<span>Space</span></a>
+            <a href="mailto:ваш@email.com" class="btn-primary">Связаться</a>
+        </div>
+    </nav>
+
+    <!-- ГЛАВНЫЙ ЭКРАН -->
+    <header class="hero">
+        <div class="container">
+            <div class="hero-badge">👋 Привет, мы создаем крутой дизайн</div>
+            <h1>Стиль, который <span>запоминают</span></h1>
+            <p>От дерзких автомобильных постеров и неоновых лендингов до нежных свадебных приглашений и строгой рекламы.</p>
+        </div>
+    </header>
+
+    <!-- ПОРТФОЛИО -->
+    <section class="portfolio">
+        <div class="container">
+            
+            <!-- КНОПКИ РАЗДЕЛОВ (ФИЛЬТРЫ) -->
+            <div class="filters" id="filters">
+                <button class="filter-btn active" data-filter="all">Все проекты</button>
+                <button class="filter-btn" data-filter="web">Веб-дизайн</button>
+                <button class="filter-btn" data-filter="auto">Авто & Постеры</button>
+                <button class="filter-btn" data-filter="print">Полиграфия</button>
+                <button class="filter-btn" data-filter="ad">Реклама</button>
+                <button class="filter-btn" data-filter="event">Ивенты</button>
+            </div>
+
+            <!-- ГАЛЕРЕЯ РАБОТ -->
+            <div class="portfolio-grid" id="portfolio-grid">
+
+                <!-- 1. NFT (Веб-дизайн) -->
+                <!-- Атрибут data-category должен совпадать с data-filter в кнопках -->
+                <article class="card" data-category="web">
+                    <div class="card-image">
+                        <img src="photo_2026-04-05_12-35-00.jpg" alt="NFT Market Design">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">Веб-дизайн</span>
+                        <h3 class="card-title">NFT Market</h3>
+                        <p class="card-desc">Главная страница маркетплейса с неоновыми акцентами.</p>
+                    </div>
+                </article>
+
+                <!-- 2. PUMA (Веб-дизайн) -->
+                <article class="card" data-category="web">
+                    <div class="card-image">
+                        <img src="photo_2026-04-05_12-35-02.jpg" alt="PUMA Promo">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">Веб-дизайн</span>
+                        <h3 class="card-title">Puma SK8TE Wrld</h3>
+                        <p class="card-desc">Промо-страница для новой коллекции кроссовок.</p>
+                    </div>
+                </article>
+
+                <!-- 3. Audi A4B5 (Авто) -->
+                <article class="card" data-category="auto">
+                    <div class="card-image">
+                        <img src="photo_2026-04-05_12-34-57.jpg" alt="Audi Poster">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">Авто постер</span>
+                        <h3 class="card-title">Audi A4B5 (2001)</h3>
+                        <p class="card-desc">Информационный ретро-постер с автомобилем.</p>
+                    </div>
+                </article>
+
+                <!-- 4. Сетка постеров авто (Авто) -->
+                <article class="card" data-category="auto">
+                    <div class="card-image">
+                        <img src="photo_2026-04-05_12-35-05.jpg" alt="Auto Posters Collection">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">Авто постеры</span>
+                        <h3 class="card-title">Коллекция Авто-постеров</h3>
+                        <p class="card-desc">Серия плакатов (Volvo, BMW, Yamaha) в едином стиле.</p>
+                    </div>
+                </article>
+
+                <!-- 5. Визитка Ri (Полиграфия) -->
+                <article class="card" data-category="print">
+                    <div class="card-image">
+                        <img src="photo_2026-04-05_12-35-04.jpg" alt="Ri Brand Identity">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">Полиграфия</span>
+                        <h3 class="card-title">Айдентика бренда "Ri"</h3>
+                        <p class="card-desc">Дизайн визитки для бренда одежды и кастомизации.</p>
+                    </div>
+                </article>
+
+                <!-- 6. Календарь (Полиграфия) -->
+                <article class="card" data-category="print">
+                    <div class="card-image">
+                        <img src="photo_2026-04-05_12-35-08.jpg" alt="Calendar 2026">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">Полиграфия</span>
+                        <h3 class="card-title">Календарь 2026</h3>
+                        <p class="card-desc">Дизайн корпоративного календаря.</p>
+                    </div>
+                </article>
+
+                <!-- 7. ТАВИ-Логистик (Реклама) -->
+                <article class="card" data-category="ad">
+                    <div class="card-image">
+                        <img src="photo_2026-04-05_12-35-07.jpg" alt="Tavi Ad">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">Реклама</span>
+                        <h3 class="card-title">ТАВИ-Логистик</h3>
+                        <p class="card-desc">Разработка рекламного баннера для социальных сетей.</p>
+                    </div>
+                </article>
+
+                <!-- 8. Свадебное приглашение (Ивенты) -->
+                <article class="card" data-category="event">
+                    <div class="card-image">
+                        <img src="photo_2026-04-05_23-54-18.jpg" alt="Wedding Invitation">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-category">Ивенты</span>
+                        <h3 class="card-title">Свадебное Приглашение</h3>
+                        <p class="card-desc">Нежный дизайн пригласительного с палитрой цветов.</p>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 
+      ===============================================================
+      СКРИПТ ДЛЯ РАБОТЫ ФИЛЬТРОВ
+      Его тоже можно вынести в отдельный файл script.js при желании
+      ===============================================================
+    -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const cards = document.querySelectorAll('.card');
+
+            filterButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    // 1. Убираем класс active у всех кнопок и даем нажатой
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    button.classList.add('active');
+
+                    // 2. Получаем категорию, которую нужно показать (например 'web' или 'all')
+                    const filterValue = button.getAttribute('data-filter');
+
+                    // 3. Проходим по всем карточкам
+                    cards.forEach(card => {
+                        const cardCategory = card.getAttribute('data-category');
+                        
+                        if (filterValue === 'all' || filterValue === cardCategory) {
+                            card.classList.remove('hide'); // Показываем
+                        } else {
+                            card.classList.add('hide'); // Прячем
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
